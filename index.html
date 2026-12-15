@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0e0c">
+  <meta name="description" content="Blessing Ifeoma Ezieh — Backend Developer building reliable APIs, clean data models and AI-powered products with Node.js, Express, Python, FastAPI and MongoDB.">
+  <title>Blessing Ifeoma Ezieh — Backend Developer</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e0c'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='%23d7f26b' font-family='Georgia,serif'%3E✳%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Back to top"><span class="wordmark-icon" aria-hidden="true">✳</span>Blessing Ifeoma Ezieh<span class="wordmark-dot">.</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#stack">Toolkit</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-contact" href="mailto:blessingezieh@gmail.com">Let's talk <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileNav" aria-label="Open navigation"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <a href="#work">Work <span aria-hidden="true">↗</span></a>
+      <a href="#about">About <span aria-hidden="true">↗</span></a>
+      <a href="#stack">Toolkit <span aria-hidden="true">↗</span></a>
+      <a href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow"><span class="eyebrow-line" aria-hidden="true"></span><span>BACKEND DEVELOPER · NODE.JS · PYTHON · FASTAPI</span></div>
+          <h1 id="hero-title">The engine<br>room of <em>good</em><br><em>products.</em><span class="hero-spark" aria-hidden="true">✳</span></h1>
+          <p class="hero-intro">I'm <strong>Blessing Ifeoma Ezieh</strong> — a backend developer who turns ideas into reliable APIs, secure payments, clean data models and AI-powered tools.</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#work">Explore my work <span class="button-arrow" aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#about"><span>A little about me</span><span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-footnote"><span class="mini-asterisk" aria-hidden="true">✳</span><span>Hackathon finalist · Back End Developer at Wakocode</span></div>
+        </div>
+
+        <div class="hero-code">
+          <div class="code-window" role="img" aria-label="Code snippet from FoodVault's payment webhook: verifying a Paystack signature and crediting a wallet">
+            <div class="chrome"><span class="browser-dots"><i></i><i></i><i></i></span><span class="chrome-file">server.js</span><span class="chrome-plus">＋</span></div>
+            <pre><code><span class="c-com">// the part users never see — and always feel</span>
+<span class="c-key">import</span> express <span class="c-key">from</span> <span class="c-str">"express"</span>;
+<span class="c-key">import</span> { verifyWebhook } <span class="c-key">from</span> <span class="c-str">"./services/paystack.js"</span>;
+
+app.<span class="c-fn">post</span>(<span class="c-str">"/api/v1/payments/webhook"</span>, <span class="c-key">async</span> (req, res) => {
+  <span class="c-key">const</span> event = <span class="c-fn">verifyWebhook</span>(req);
+  <span class="c-key">if</span> (!event) <span class="c-key">return</span> res.<span class="c-fn">sendStatus</span>(<span class="c-num">401</span>);
+
+  <span class="c-key">await</span> wallet.<span class="c-fn">credit</span>(event.customer, event.amount / <span class="c-num">100</span>);
+  <span class="c-key">return</span> res.<span class="c-fn">sendStatus</span>(<span class="c-num">200</span>);
+});</code></pre>
+            <div class="code-status"><span class="status-dot" aria-hidden="true"></span><span>200 OK</span><span class="status-sep">·</span><span>12 ms</span><span class="status-sep">·</span><span>mongodb: connected</span></div>
+          </div>
+          <p class="code-caption">↳ Simplified from <strong>FoodVault</strong>'s payment flow.</p>
+        </div>
+      </div>
+
+      <div class="container hero-base">
+        <span>SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span>
+        <span>APIS <span class="base-dot">●</span> DATA <span class="base-dot">●</span> AUTH <span class="base-dot">●</span> AI</span>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Reliable APIs, clean data, secure auth, AI-ready backends">
+      <div class="marquee-track" aria-hidden="true">
+        <span>RELIABLE APIS <i>✳</i> CLEAN DATA <i>✳</i> SECURE AUTH <i>✳</i> AI-READY BACKENDS <i>✳</i> ALWAYS SHIPPING <i>✳</i></span>
+        <span>RELIABLE APIS <i>✳</i> CLEAN DATA <i>✳</i> SECURE AUTH <i>✳</i> AI-READY BACKENDS <i>✳</i> ALWAYS SHIPPING <i>✳</i></span>
+      </div>
+    </div>
+
+    <!-- ============ WORK ============ -->
+    <section class="work section-pad" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><span class="section-kicker"><span class="kicker-mark" aria-hidden="true"></span>01 / SELECTED WORK</span><h2 id="work-title">Things I've<br><em>built.</em></h2></div>
+          <p>Real projects from my GitHub — APIs, web apps and AI products. Open any card for the story, the stack and the links to the code and live demos.</p>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- 01 · FoodVault -->
+          <button class="project-card reveal" type="button" data-project="foodvault" aria-label="View FoodVault project details">
+            <div class="project-visual visual-foodvault">
+              <span class="visual-corner">01 / 04</span>
+              <div class="fv-orbit orbit-a" aria-hidden="true"></div>
+              <div class="fv-orbit orbit-b" aria-hidden="true"></div>
+              <div class="phone phone-fv">
+                <div class="phone-notch"></div>
+                <div class="phone-inner">
+                  <div class="phone-brand">food<span>vault</span></div>
+                  <div class="phone-greeting">Good morning, Blessing <span>✳</span></div>
+                  <div class="phone-balance"><span>WALLET BALANCE</span><strong>₦248,500<span>.00</span></strong><small>↗ funded via Paystack</small></div>
+                  <div class="phone-subheading">Savings goals <span>↗</span></div>
+                  <div class="fv-goal"><div><span>Rent — December</span><b>72%</b></div><div class="fv-bar"><i style="--w:72%"></i></div></div>
+                  <div class="fv-goal"><div><span>New laptop</span><b>45%</b></div><div class="fv-bar"><i style="--w:45%"></i></div></div>
+                  <div class="phone-tile"><span class="tile-icon">✳</span><span>Deposit confirmed<small>Paystack webhook · verified</small></span><b>+₦50,000</b></div>
+                </div>
+              </div>
+              <div class="fv-label">SAVE SMART.<br>PAY SECURE <span>↗</span></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">FINTECH · SAVINGS &amp; PAYMENTS · NODE.JS API</span>
+                <h3>FoodVault</h3>
+                <p>A savings and investment backend where money moves safely.</p>
+              </div>
+              <span class="project-open" aria-hidden="true">↗</span>
+            </div>
+          </button>
+
+          <!-- 02 · BizPilot -->
+          <button class="project-card reveal" type="button" data-project="bizpilot" aria-label="View BizPilot project details">
+            <div class="project-visual visual-bizpilot">
+              <span class="visual-corner">02 / 04</span>
+              <div class="bp-glow" aria-hidden="true"></div>
+              <div class="bp-panel">
+                <div class="bp-top"><strong>bizpilot<span>✳</span></strong><span class="bp-pill">LIVE</span></div>
+                <div class="bp-grid">
+                  <div class="bp-score">
+                    <div class="bp-ring"><span>82</span><small>/100</small></div>
+                    <p>Business health</p>
+                  </div>
+                  <div class="bp-stats">
+                    <div class="bp-stat"><span>Sales today</span><b>₦86,400</b><i class="up">↗ 18%</i></div>
+                    <div class="bp-stat"><span>Low stock</span><b>3 items</b><i class="warn">restock soon</i></div>
+                  </div>
+                </div>
+                <div class="bp-chat">
+                  <div class="bp-bubble ask">How were sales this week?</div>
+                  <div class="bp-bubble answer"><span class="bp-ai">AI</span> Up 18% on last week — Saturday was your best day. Two items are running low.</div>
+                </div>
+              </div>
+              <div class="bp-label">RUN THE SHOP.<br>NOT THE PAPERWORK <span>↗</span></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">AI PRODUCT · SMALL BUSINESS · FULL-STACK</span>
+                <h3>BizPilot</h3>
+                <p>An AI copilot that helps small businesses run themselves smarter.</p>
+              </div>
+              <span class="project-open" aria-hidden="true">↗</span>
+            </div>
+          </button>
+
+          <!-- 03 · TailorMeasure -->
+          <button class="project-card reveal" type="button" data-project="tailormeasure" aria-label="View TailorMeasure project details">
+            <div class="project-visual visual-tailormeasure">
+              <span class="visual-corner">03 / 04</span>
+              <div class="tm-sheet">
+                <div class="tm-head"><strong>Measurement Book</strong><span class="tm-tag">FEMALE</span></div>
+                <div class="tm-client"><span class="tm-avatar">AO</span><div><strong>Adaeze Okafor</strong><small>Dress · delivery 20 Dec</small></div><span class="tm-saved">SAVED ✓</span></div>
+                <div class="tm-rows">
+                  <div><span>Bust</span><b>38</b><i>in</i></div>
+                  <div><span>Waist</span><b>32</b><i>in</i></div>
+                  <div><span>Hip</span><b>42</b><i>in</i></div>
+                  <div><span>Shoulder</span><b>16</b><i>in</i></div>
+                  <div><span>Sleeve length</span><b>22</b><i>in</i></div>
+                  <div><span>Dress length</span><b>58</b><i>in</i></div>
+                </div>
+                <div class="tm-note">✎ Note: prefers a loose waist, no zip.</div>
+              </div>
+              <div class="tm-label">PEN &amp; PAPER,<br>RETIRED <span>↗</span></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">UTILITY · WEB APP · HTML · CSS · JAVASCRIPT</span>
+                <h3>TailorMeasure</h3>
+                <p>A tailor's measurement book that lives in the browser — live on Vercel.</p>
+              </div>
+              <span class="project-open" aria-hidden="true">↗</span>
+            </div>
+          </button>
+
+          <!-- 04 · Attendance API -->
+          <button class="project-card reveal" type="button" data-project="attendance" aria-label="View the Attendance Tracking API project details">
+            <div class="project-visual visual-attendance">
+              <span class="visual-corner">04 / 04</span>
+              <div class="att-term">
+                <div class="att-term-bar"><span class="browser-dots"><i></i><i></i><i></i></span><span>POST /api/v1/mark</span></div>
+                <pre class="att-json">{
+  <span class="j-key">"student"</span>: <span class="j-str">"chioma.dev@gmail.com"</span>,
+  <span class="j-key">"track"</span>: <span class="j-str">"Backend Development"</span>,
+  <span class="j-key">"status"</span>: <span class="j-str">"present"</span>,
+  <span class="j-key">"markedBy"</span>: <span class="j-str">"cron ▸ 13:59"</span>
+}</pre>
+                <div class="att-result"><span class="att-ok">✓ marked</span><span>attendance: 92%</span></div>
+              </div>
+              <div class="att-chips" aria-hidden="true"><span>auto-absence ✓</span><span>per-track reports</span><span>date ranges</span></div>
+              <div class="att-label">WHO SHOWED UP?<br>NOW YOU KNOW <span>↗</span></div>
+            </div>
+            <div class="project-info">
+              <div>
+                <span class="project-meta">EDUCATION · REST API · NODE.JS · MONGODB</span>
+                <h3>Attendance API</h3>
+                <p>Enrolment and attendance tracking for learning cohorts, on autopilot.</p>
+              </div>
+              <span class="project-open" aria-hidden="true">↗</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="work-outro reveal"><span aria-hidden="true">✳</span><p>More experiments live on my GitHub — these are the ones that shipped.</p><a href="https://github.com/DAFAVOR" target="_blank" rel="noopener">Visit github.com/DAFAVOR <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section-pad" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-poster reveal" aria-label="Graphic poster that says code that ships">
+          <div class="about-poster-top"><span>BACKEND<br>BY NATURE</span><span>BE / <span data-year>2026</span></span></div>
+          <div class="about-poster-type">CODE<br>THAT<br><em>SHIPS</em><br>THINGS<span>.</span></div>
+          <div class="about-poster-flower" aria-hidden="true">✳</div>
+          <div class="about-poster-bottom"><span>MAKE IT WORK. THEN MAKE IT SING.</span><span>↗</span></div>
+        </div>
+        <div class="about-copy reveal">
+          <span class="section-kicker"><span class="kicker-mark" aria-hidden="true"></span>02 / A LITTLE ABOUT ME</span>
+          <h2 id="about-title">Hi, I'm <em>Blessing Ifeoma Ezieh.</em></h2>
+          <p class="about-lead">I'm a backend developer with a soft spot for the parts users never see — the API that answers in milliseconds, the webhook that never drops a payment, the cron job that quietly marks a class roster at 13:59.</p>
+          <p class="about-secondary">My path here wasn't a straight line: I studied Political Science at the University of Nigeria, Nsukka, then taught myself to code. It turns out the same skills — asking good questions and thinking clearly under pressure — make a fine backend developer too. Today I build with Node.js, Express, MongoDB, Python and FastAPI, and I'm most at home where backend meets AI.</p>
+          <div class="about-divider"></div>
+          <div class="about-details">
+            <div><span>NOW</span><strong>Back End Developer at Wakocode</strong></div>
+            <div><span>THEN</span><strong>B.A. Political Science, UNN</strong></div>
+            <div><span>WIN</span><strong>Hackathon finalist — 3rd place</strong></div>
+            <div><span>HOME</span><strong>Ado Ekiti, Nigeria — open to remote</strong></div>
+          </div>
+          <div class="about-links">
+            <a class="text-link" href="https://www.linkedin.com/in/blessing-ifeoma-ezieh" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/DAFAVOR" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TOOLKIT ============ -->
+    <section class="stack section-pad" id="stack" aria-labelledby="stack-title">
+      <div class="container">
+        <div class="services-heading reveal">
+          <span class="section-kicker"><span class="kicker-mark" aria-hidden="true"></span>03 / MY TOOLKIT</span>
+          <div><h2 id="stack-title">Tools I<br><em>reach for.</em></h2><p>The stack behind every project on this page — chosen for reliability, kept sharp with constant use.</p></div>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-card reveal"><span class="stack-num">01</span><h3>Languages</h3><p>JavaScript on Node.js, and Python for services and data-flavoured work.</p><div class="stack-tags"><span>JavaScript</span><span>Node.js</span><span>Python</span></div></div>
+          <div class="stack-card reveal"><span class="stack-num">02</span><h3>Frameworks</h3><p>REST APIs with Express.js and FastAPI — typed, validated, documented.</p><div class="stack-tags"><span>Express.js</span><span>FastAPI</span><span>REST</span></div></div>
+          <div class="stack-card reveal"><span class="stack-num">03</span><h3>Databases</h3><p>MongoDB modelling with Mongoose schemas, indexes and virtuals that stay fast as data grows.</p><div class="stack-tags"><span>MongoDB</span><span>Mongoose</span></div></div>
+          <div class="stack-card reveal"><span class="stack-num">04</span><h3>Auth &amp; security</h3><p>JWT sessions, hashed passwords, hardened headers and rate limiting as defaults — not afterthoughts.</p><div class="stack-tags"><span>JWT</span><span>bcrypt</span><span>Helmet</span><span>Rate limits</span></div></div>
+          <div class="stack-card reveal"><span class="stack-num">05</span><h3>Payments &amp; Web3</h3><p>Paystack deposits and webhook verification, plus on-chain deposit checks with Polygon/MATIC.</p><div class="stack-tags"><span>Paystack</span><span>Webhooks</span><span>ethers.js</span></div></div>
+          <div class="stack-card reveal"><span class="stack-num">06</span><h3>Testing &amp; tooling</h3><p>A Jest + Supertest suite, Swagger docs generated from the routes, cron jobs and clean Git history.</p><div class="stack-tags"><span>Jest</span><span>Supertest</span><span>Swagger</span><span>node-cron</span><span>Git</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-rings" aria-hidden="true"></div>
+      <div class="container contact-inner">
+        <span class="contact-kicker"><span class="contact-dot" aria-hidden="true"></span>04 / HAVE SOMETHING IN MIND?</span>
+        <h2 id="contact-title">Let's build<br><em>something reliable.</em><span aria-hidden="true">✳</span></h2>
+        <div class="contact-bottom">
+          <div>
+            <p>A backend role, an internship, a hackathon team, or an API that needs building — my inbox is open and I reply fast.</p>
+            <a class="email-link" href="mailto:blessingezieh@gmail.com"><span>blessingezieh@gmail.com</span> <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="contact-side">
+            <span class="availability"><span aria-hidden="true"></span>OPEN TO ROLES &amp; COLLABORATIONS</span>
+            <div class="contact-buttons">
+              <button class="copy-button" id="copyEmail" type="button">Copy email <span aria-hidden="true">↗</span></button>
+              <a class="copy-button ghost" href="https://www.linkedin.com/in/blessing-ifeoma-ezieh" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+              <a class="copy-button ghost" href="https://github.com/DAFAVOR" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top" aria-label="Back to top">✳ Blessing Ifeoma Ezieh<span>.</span></a>
+      <span>© <span data-year>2026</span> Blessing Ifeoma Ezieh · Built with intention.</span>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- ============ PROJECT DIALOG ============ -->
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="modalTitle">
+    <div class="project-dialog-inner">
+      <button class="dialog-close" id="closeProject" type="button" aria-label="Close project details">×</button>
+      <div class="modal-body">
+        <span class="modal-eyebrow" id="modalEyebrow"></span>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-subtitle" id="modalSubtitle"></p>
+        <div class="modal-divider"></div>
+        <div class="modal-columns">
+          <div>
+            <span class="modal-label">THE IDEA</span>
+            <p id="modalDescription"></p>
+          </div>
+          <div>
+            <span class="modal-label">HOW IT'S BUILT</span>
+            <p id="modalApproach"></p>
+            <span class="modal-label services-label">STACK</span>
+            <div class="modal-tags" id="modalTags"></div>
+          </div>
+        </div>
+        <div class="modal-links" id="modalLinks"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
